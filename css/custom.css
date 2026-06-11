@@ -1,0 +1,40 @@
+/* Add here all your CSS customizations */
+.partnering
+{
+    background: url(../images/backgrounds/partners.jpg) no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.careers
+{
+    background: url(../images/backgrounds/careers.jpg) no-repeat;
+    background-size: cover;
+    background-position: top center;
+}
+
+.contactus
+{
+    background: url(../images/backgrounds/contactus.jpg) no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+@media only screen and (min-width:450px)
+{
+    .partnering
+    {
+        background-size: 100%;
+    }
+    
+    .careers
+    {
+        background-size: 100%;
+    }
+
+    .contactus
+    {
+        background-size: 100%;
+    }
+
+}
